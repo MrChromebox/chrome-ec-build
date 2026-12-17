@@ -136,7 +136,7 @@ done
 
 # --- Apollolake (NPCX, 2017) -------------------------------------------------
 register_board coral "firmware-coral-10068.B" coral
-for b in reef pyro sand snappy nasher; do
+for b in reef pyro sand snappy; do
 	register_board "$b" "firmware-reef-9042.B" reef
 done
 
@@ -229,13 +229,13 @@ BRASWELL_BOARDS=(banon celes cyan edgar kefka reks relm setzer terra ultima wizp
 SKYLAKE_BOARDS=(asuka caroline cave chell lars sentry)
 APOLLOLAKE_BOARDS=(coral pyro reef sand snappy)
 KABYLAKE_BOARDS=(atlas endeavour eve fizz karma nami nautilus nocturne rammus soraka)
-GRUNT_BOARDS=(aleena careena grunt liara treeya)
-OCTOPUS_BOARDS=(ampton bloog bobba casta dood fleex foob garg lick meep phaser yorp)
+GRUNT_BOARDS=(aleena careena liara treeya)
+OCTOPUS_BOARDS=(ampton bloog bobba casta dood fleex foob garg lick meep phaser)
 HATCH_BOARDS=(akemi dratini helios jinlon kindred kohaku nightfury)
 PUFF_BOARDS=(ambassador dooly genesis moonbuggy puff scout)
 ZORK_BOARDS=(berknip dirinboz ezkinil gumboz morphius shuboz vilboz woomax)
 GUYBRUSH_BOARDS=(dewatt nipperkin)
-DEDEDE_BOARDS=(awasuki beadrix beetley blipper boten boxy bugzzy cret dexi dibbi dita drawcia galtic kracko lantis madoo magolor metaknight pirika sasuke sasukette storo taranza waddledee waddledoo)
+DEDEDE_BOARDS=(awasuki beadrix blipper boten boxy bugzzy cret dexi dibbi dita drawcia galtic kracko lantis madoo magolor metaknight pirika sasuke sasukette storo taranza)
 VOLTEER_BOARDS=(chronicler collis copano delbin drobit eldrid elemi lindar voema volet voxel)
 BRYA_BOARDS=(anahera banshee brya crota dochi felwinter gimble kano marasov mithrax omnigul osiris primus redrix taeko taniks vell volmar xol)
 BRASK_BOARDS=(aurash brask bujia constitution gaelin gladios kinox kuldax lisbon moli moxie nova)
