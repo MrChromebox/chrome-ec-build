@@ -157,14 +157,14 @@ done
 
 # --- Grunt (AMD Stoney, 2018) → firmware-grunt-11031.B -----------------------
 GRUNT_BRANCH="firmware-grunt-11031.B"
-for b in aleena careena grunt liara treeya; do
+for b in aleena careena liara treeya; do
 	register_board "$b" "$GRUNT_BRANCH" kahlee
 done
 
 # --- Octopus (Gemini Lake, 2018–2019) → firmware-octopus-11297.B -------------
 OCTOPUS_BRANCH="firmware-octopus-11297.B"
 register_board ampton "$OCTOPUS_BRANCH" octopus "$IMAGE_COREBOOT_SDK" nds32
-for b in bloog bobba casta dood fleex foob garg lick meep phaser yorp; do
+for b in bloog bobba casta dood fleex foob garg lick meep phaser; do
 	register_board "$b" "$OCTOPUS_BRANCH" octopus "$IMAGE_FOCAL"
 done
 
@@ -196,10 +196,10 @@ done
 # --- Dedede (Jasper Lake, 2020–2021) → firmware-dedede-13606.B-master ---------
 # Boards present on the firmware branch and in coreboot google/dedede blobs.
 DEDEDE_BRANCH="firmware-dedede-13606.B-master"
-for b in bugzzy cret madoo magolor metaknight sasuke waddledoo; do
+for b in bugzzy cret madoo magolor metaknight sasuke; do
 	register_board "$b" "$DEDEDE_BRANCH" dedede "$IMAGE_FOCAL"
 done
-for b in awasuki beadrix beetley blipper boten boxy dexi dibbi dita drawcia galtic kracko lantis pirika sasukette storo taranza waddledee; do
+for b in awasuki beadrix blipper boten boxy dexi dibbi dita drawcia galtic kracko lantis pirika sasukette storo taranza; do
 	register_board "$b" "$DEDEDE_BRANCH" dedede "$IMAGE_COREBOOT_SDK" nds32
 done
 
